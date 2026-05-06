@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/lcdfont.dir/main.c.o -o lcdfont  lcd/liblcd.a font/libfont.a -lm 
