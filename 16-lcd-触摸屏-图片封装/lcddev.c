@@ -48,7 +48,11 @@ void draw_rgb(int x, int y, char *rgb, int rgbw, int rgbh)
     {
         for(int j=0; j<dw; j++)
         {   
-            memcpy(p+j, rgb+j*3, 3);
+            // ========= 原代码（错误） =========
+            // memcpy(p + j, rgb + j * 3, 3);
+            // ========= 改为下面两行 =========
+            unsigned int color = (rgb[j*3] << 16) | (rgb[j*3+1] << 8) | rgb[j*3+2];
+            p[j] = color;   // 若需要不透明alpha，可改为 color | 0xFF000000
         }
         //屏幕和rgb数据都移动到下一行
         p += lcd->w;
