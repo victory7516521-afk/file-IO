@@ -1,0 +1,1 @@
+arm-linux-gcc CMakeFiles/main.dir/main.c.o CMakeFiles/main.dir/lcddev.c.o -o main   -L/mnt/hgfs/file---io/29-libjpeg使用/./libjpeg-arm/lib  -Wl,-rpath,/mnt/hgfs/file---io/29-libjpeg使用/./libjpeg-arm/lib -ljpeg 

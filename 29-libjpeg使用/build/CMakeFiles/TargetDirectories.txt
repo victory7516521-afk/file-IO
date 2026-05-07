@@ -1,0 +1,3 @@
+/mnt/hgfs/file---io/29-libjpeg使用/build/CMakeFiles/main.dir
+/mnt/hgfs/file---io/29-libjpeg使用/build/CMakeFiles/edit_cache.dir
+/mnt/hgfs/file---io/29-libjpeg使用/build/CMakeFiles/rebuild_cache.dir
