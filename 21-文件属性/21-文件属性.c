@@ -14,17 +14,17 @@ int main(void)
         return -1;
     }
     //输入文件大小和文件最新修改数据
-    printf("%ld\n",buf.st_size);
+    printf("文件大小：%ld\n",buf.st_size);
     struct timespec time={0,0};
     while(1)
     {
-        int ret = stat("./t.txt",&buf);
+        ret = stat("./t.txt",&buf);
         if(ret<0)
         {
             perror("stat error\n");
             continue;
         }
-        if(time.tv_sec<buf.st_mtim.tv_sec)
+        if(time.tv_sec<buf.st_mtim.tv_sec)//两端时间对比，旧时间肯定比新时间小
         {
             //把最新的修改时间保存在time里面
             memcpy(&time,&buf.st_mtim,sizeof(struct timespec));
