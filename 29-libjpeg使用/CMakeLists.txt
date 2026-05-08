@@ -14,7 +14,7 @@ include_directories(./libjpeg-arm/include)
 
 #添加库路径   -L./libjpeg-arm/lib
 link_directories(./libjpeg-arm/lib)
-
+#添加可执行文件
 add_executable(main  main.c lcddev.c)
-
-target_link_libraries(main jpeg)  #-ljpeg
+#链接库
+target_link_libraries(main jpeg)  #-ljpeg -l会自动加上lib 
