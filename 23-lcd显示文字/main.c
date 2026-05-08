@@ -20,7 +20,7 @@ int main(void)
     fontPrint(f, bm, 10, 4, "北京", 0xff000000, 0);
 
 //5.显示在lcd上
-lcd->draw_rgb(0,0,bm->map,bm->width,bm->height);
+lcd->draw_rgb(0,0,bm->map,bm->width,bm->height);//相当于一张字体图片
 
 
 // 关闭字体库
